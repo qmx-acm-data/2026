@@ -15,6 +15,14 @@
       "color": "beginner",
       "scope": "DFS的选择、递归、撤销及边界恢复",
       "hidden": true
+    },
+    {
+      "id": "algorithm-content-feishu-part-2-1",
+      "label": "DFS",
+      "fullLabel": "深度优先搜索（DFS）",
+      "color": "beginner",
+      "scope": "深度优先搜索（DFS）的标准定义、前置概念、典型基本实现和适用条件；扩展应用按子项或具体题目另评。",
+      "hidden": true
     }
   ]
 }

@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "nodeId": "custom-1ad34ce4-b07d-4552-8f64-e0cda29402e8",
+  "introduction": "**统合DFS与BFS+回溯+剪枝+记忆化的总的基础搜索**",
+  "featuredNotePaths": [
+    "algorithms/notes/public/d12124be-77b4-4ded-9f7e-cba6ee451f80.md"
+  ],
+  "updatedAt": "2026-12-01T15:49:29.817Z",
+  "author": {
+    "id": 314133216,
+    "login": "time-lo"
+  }
+}

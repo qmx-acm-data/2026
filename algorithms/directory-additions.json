@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "topics": [
+    {
+      "id": "custom-1ad34ce4-b07d-4552-8f64-e0cda29402e8",
+      "parentId": "group-search-foundation",
+      "label": "基础搜索",
+      "fullLabel": "基础搜索",
+      "kind": "algorithm",
+      "color": "intermediate",
+      "scope": "",
+      "requestId": "518ea854-f42e-44b1-9a8d-869784c23b7e",
+      "createdAt": "2026-12-01T15:46:50.943Z",
+      "createdBy": {
+        "id": 314133216,
+        "login": "time-lo"
+      }
+    }
+  ]
+}

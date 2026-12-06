@@ -5,9 +5,9 @@ title: 正难则反
 introduction: 正向难做，那就反过来。（有的时候阴一些，正着难想，反着好想，但是反着却难实现，而正着容易实现，那就再用一次吧）
 authorId: 314133216
 author: time-lo
-updatedAt: 2026-11-26T09:42:10.112Z
+updatedAt: 2026-12-06T13:11:53.738Z
 recommendation:
-  tier: S
+  tier: A
   prerequisiteIds: []
   reason: 统筹穿插整个阶段，一种经典思想。
 ---

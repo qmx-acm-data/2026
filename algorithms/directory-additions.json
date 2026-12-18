@@ -15,6 +15,21 @@
         "id": 314133216,
         "login": "time-lo"
       }
+    },
+    {
+      "id": "custom-1763fa7e-df32-4796-a078-51eaf06df044",
+      "parentId": "group-tree-special",
+      "label": "基环树",
+      "fullLabel": "基环树",
+      "kind": "algorithm",
+      "color": "beginner",
+      "scope": "",
+      "requestId": "4a63abe7-8492-4e02-ac71-4b50a5c9fdd7",
+      "createdAt": "2026-12-18T12:55:12.946Z",
+      "createdBy": {
+        "id": 314133216,
+        "login": "time-lo"
+      }
     }
   ]
 }
